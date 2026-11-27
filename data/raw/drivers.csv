@@ -1,0 +1,11 @@
+driverId,driverName,homeCity,hireDate,driverStatus
+301,Karim,Rabat,2023-04-10,Active
+302,Hanae,Casablanca,2023-06-21,Active
+303,Bilal,Marrakech,2022-11-05,Active
+304,Nour,Rabat,2024-01-18,Inactive
+305,Adil,Tangier,2023-09-02,Active
+306,Maha,Agadir,2024-02-12,Active
+307,Reda,Casablanca,2022-08-30,Active
+308,Sanae,Fes,2023-12-14,Active
+309,Othmane,Kenitra,2024-03-08,Inactive
+310,Aya,Marrakech,2023-05-27,Active

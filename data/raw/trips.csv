@@ -1,0 +1,102 @@
+tripId,driverId,pickupZoneId,dropoffZoneId,tripDate,durationMinutes,distanceKm,fareAmount,tipAmount,paymentMethod,tripStatus,vehicleType
+5002,303,10,5,2025-05-17,27.0,10.5,49.72,10.0,Card,Completed,Electric
+5003,302,8,2,2025-06-15,97.0,27.2,71.72,0.0,Cash,Completed,Van
+5004,309,7,2,2025-05-11,24.0,6.7,26.65,0.0,Card,Completed,Electric
+5005,309,9,1,2025-04-21,12.0,5.8,27.82,0.0,Card,Completed,Comfort
+5006,304,6,10,2025-04-22,8.0,3.1,17.04,0.0,Bank Transfer,Cancelled,Electric
+5007,307,3,11,2025-04-05,8.0,2.7,17.43,0.0,Bank Transfer,Completed,Van
+5008,310,3,2,2025-04-25,,12.4,37.02,20.0,Wallet,In Progress,Comfort
+5009,304,8,7,2025-06-14,59.0,14.2,43.64,0.0,Card,Completed,Van
+5010,305,6,2,2025-04-02,87.0,26.2,86.43,0.0,Card,Completed,Van
+5011,310,4,5,2025-04-28,86.0,28.6,82.06,0.0,Card,Completed,Electric
+5012,304,9,7,2025-05-20,92.0,27.3,110.86,5.0,Cash,Cancelled,Van
+5013,307,1,11,2025-06-24,7.0,2.2,16.76,20.0,Bank Transfer,Completed,Standard
+5014,306,7,8,2025-05-02,94.0,30.4,121.39,15.0,Card,Cancelled,Standard
+5015,301,4,5,2025-04-23,26.0,10.5,40.84,0.0,Bank Transfer,Completed,Electric
+5016,303,1,11,2025-06-13,69.0,25.8,77.09,20.0,Cash,Completed,Standard
+5017,303,4,10,2025-04-28,70.0,25.9,70.78,5.0,Bank Transfer,Completed,Van
+5018,302,9,2,2025-04-12,102.0,25.7,74.67,15.0,Card,In Progress,Comfort
+5019,304,9,4,2025-06-19,23.0,8.8,31.3,0.0,,In Progress,Standard
+5020,310,6,9,2025-04-07,20.0,6.0,22.48,10.0,Cash,Completed,Van
+5021,307,3,11,2025-06-23,27.0,13.2,44.32,20.0,Bank Transfer,Completed,Electric
+5022,307,6,4,2025-06-14,126.0,30.2,118.47,15.0,Wallet,Completed,Electric
+5023,303,5,9,2025-06-14,18.0,7.9,30.93,20.0,Wallet,Cancelled,Electric
+5024,309,8,10,2025-04-18,64.0,18.6,74.13,0.0,Bank Transfer,Cancelled,Van
+5025,304,4,10,2025-04-11,33.0,10.8,49.71,20.0,Card,Completed,Standard
+5026,309,8,7,2025-05-23,73.0,29.8,126.19,0.0,Wallet,Cancelled,Standard
+5027,307,6,4,2025-05-24,24.0,7.8,36.55,0.0,Wallet,Completed,Standard
+5028,303,5,6,2025-05-17,66.0,27.1,91.15,10.0,Card,Completed,Electric
+5029,303,3,9,2025-05-10,35.0,14.5,50.84,5.0,Wallet,Completed,Comfort
+5030,305,10,8,2025-06-06,59.0,18.0,53.6,10.0,Bank Transfer,Cancelled,Comfort
+5031,308,9,8,,11.0,3.1,19.67,10.0,Card,Completed,Electric
+5032,304,7,2,2025-04-18,32.0,9.8,31.04,0.0,Wallet,In Progress,Standard
+5033,305,10,4,2025-04-29,16.0,8.1,29.18,0.0,Wallet,Completed,Standard
+5034,308,2,10,2025-05-25,5.0,1.5,11.59,0.0,Card,Completed,Comfort
+5035,307,10,9,2025-05-13,103.0,29.3,115.94,5.0,Cash,Completed,Comfort
+5036,306,7,3,2025-05-09,45.0,20.8,83.18,0.0,Bank Transfer,Cancelled,Electric
+5037,304,5,9,2025-04-03,33.0,11.5,40.51,5.0,Wallet,Completed,Comfort
+5038,304,7,6,2025-05-10,39.0,15.5,49.08,0.0,Bank Transfer,Completed,Electric
+5039,303,6,1,2025-06-24,22.0,5.7,30.22,15.0,Wallet,Completed,Electric
+5040,308,6,1,2025-04-30,49.0,23.0,86.56,0.0,Cash,Completed,Electric
+5041,310,2,9,2025-06-06,14.0,5.4,24.87,20.0,Bank Transfer,Completed,Comfort
+5042,304,7,6,2025-06-10,23.0,11.1,37.16,0.0,Bank Transfer,Cancelled,Comfort
+5043,304,10,1,2025-04-04,94.0,23.5,89.97,0.0,Cash,Completed,Standard
+5044,309,8,3,2025-06-10,66.0,25.3,,10.0,Card,Cancelled,Van
+5045,301,10,4,2025-04-30,16.0,6.5,32.99,5.0,Card,Completed,Comfort
+5046,301,9,3,2025-05-06,47.0,19.8,69.69,0.0,Cash,Completed,Comfort
+5047,307,4,5,2025-04-20,21.0,10.5,49.42,20.0,Bank Transfer,Cancelled,Comfort
+5048,303,6,3,2025-05-22,25.0,7.7,25.9,0.0,Bank Transfer,Completed,Standard
+5049,304,3,2,2025-04-28,37.0,10.0,40.13,0.0,Cash,Completed,Electric
+5050,310,5,4,2025-05-24,25.0,8.5,33.7,5.0,Bank Transfer,Completed,Van
+5051,302,10,1,2025-05-27,31.0,14.0,47.32,0.0,Card,Completed,Van
+5052,303,4,3,2025-04-18,40.0,12.1,43.36,20.0,Bank Transfer,Completed,Van
+5053,309,4,1,2025-06-08,59.0,28.6,86.22,0.0,Card,Completed,Comfort
+5054,304,8,1,2025-04-21,5.0,1.8,15.19,20.0,Cash,Cancelled,Van
+5055,310,8,9,2025-05-30,54.0,15.5,55.76,15.0,Wallet,Completed,Van
+5056,302,2,6,2025-06-01,32.0,14.0,49.13,5.0,Cash,Completed,Standard
+5057,306,6,9,2025-06-12,45.0,16.6,60.95,5.0,Wallet,completed,Standard
+5058,307,3,10,2025-05-03,62.0,28.9,103.96,20.0,Card,Cancelled,Van
+5059,310,3,4,2025-04-20,50.0,15.6,69.66,20.0,Wallet,Completed,Comfort
+5060,305,1,2,2025-04-29,86.0,24.4,89.33,15.0,Wallet,Cancelled,Comfort
+5061,303,1,10,2025-06-12,23.0,9.9,39.91,10.0,Wallet,Completed,Van
+5062,310,4,1,2025-05-29,10.0,4.3,21.91,0.0,Wallet,Completed,Electric
+5063,310,11,10,2025-06-27,52.0,21.0,58.34,5.0,Bank Transfer,Completed,Comfort
+5064,301,7,6,2025-04-27,62.0,19.4,60.5,0.0,Bank Transfer,Cancelled,Comfort
+5065,303,4,5,2025-05-09,88.0,28.1,90.42,15.0,Card,Completed,Electric
+5066,309,6,8,2025-04-02,86.0,21.8,91.81,20.0,Wallet,In Progress,Comfort
+5067,301,1,8,2025-05-18,71.0,28.2,98.94,15.0,Cash,Completed,Comfort
+5068,304,11,5,2025-04-04,60.0,23.2,87.25,5.0,Bank Transfer,Completed,Van
+5069,307,6,1,2025-05-03,53.0,16.8,47.55,10.0,Card,In Progress,Van
+5070,306,9,2,2025-04-03,101.0,26.6,73.8,5.0, card ,In Progress,Electric
+5071,307,8,4,2025-05-30,46.0,21.7,69.62,15.0,Bank Transfer,Completed,Van
+5072,310,9,6,2025-06-22,64.0,30.8,91.86,0.0,Wallet,Completed,Electric
+5073,301,7,11,2025-06-27,5.0,1.7,12.7,10.0,Card,Cancelled,Standard
+5074,310,4,3,2025-06-01,47.0,13.1,55.85,15.0,Wallet,Completed,Comfort
+5075,305,3,2,2025-06-01,92.0,22.4,74.45,10.0,Cash,Completed,Electric
+5076,309,1,2,2025-06-02,67.0,18.4,73.37,15.0,Bank Transfer,Completed,Van
+5077,310,7,1,2025-05-15,35.0,17.5,64.28,10.0,Cash,Completed,Electric
+5078,301,9,11,2025-06-21,5.0,1.5,13.32,0.0,Wallet,In Progress,Van
+5079,309,9,11,2025-04-03,76.0,26.8,82.87,15.0,Cash,In Progress,Van
+5080,302,8,9,2025-04-12,28.0,11.9,45.82,20.0,Card,Completed,Standard
+5081,302,5,8,2025-05-13,76.0,26.7,73.39,0.0,Bank Transfer,Completed,Electric
+5082,304,4,9,2025-05-02,60.0,22.3,62.24,0.0,Bank Transfer,In Progress,Electric
+5083,301,2,9,2025-05-30,31.0,12.6,41.78,20.0,Bank Transfer,Completed,Van
+5084,304,2,7,2025-05-10,74.0,22.1,69.91,0.0,Card,Completed,Electric
+5085,308,2,4,2025-04-24,9.0,2.6,18.37,0.0,Bank Transfer,Cancelled,Standard
+5086,307,7,2,2025-05-14,69.0,21.2,59.83,0.0,Card,Cancelled,Van
+5087,310,10,7,2025-06-23,60.0,27.2,72.5,0.0,Wallet,Cancelled,Comfort
+5088,309,3,1,2025-04-21,41.0,12.0,48.05,0.0,Cash,Cancelled,Standard
+5089,310,2,11,2025-04-27,118.0,29.0,103.0,0.0,Wallet,Completed,Comfort
+5090,303,2,8,2025-04-24,18.0,4.6,19.14,0.0,Bank Transfer,Completed,Electric
+5091,304,8,5,2025-05-23,26.0,8.4,40.13,20.0,Wallet,In Progress,Standard
+5092,304,2,1,2025-05-21,43.0,10.7,43.97,0.0,Bank Transfer,Completed,Electric
+5093,306,8,9,2025-06-17,13.0,4.6,24.35,5.0,Bank Transfer,Completed,Van
+5094,301,8,2,2025-06-25,101.0,27.8,103.53,5.0,Wallet,Completed,Van
+5095,301,8,1,2025-04-30,5.0,1.2,11.33,0.0,Bank Transfer,Completed,Standard
+5096,305,3,4,2025-05-23,10.0,3.6,16.04,10.0,Card,In Progress,Comfort
+5097,305,7,8,2025-05-21,77.0,26.5,102.15,15.0,Wallet,Completed,Standard
+5098,306,4,8,2025-05-14,35.0,10.9,37.94,10.0,Card,Completed,Van
+5099,309,9,8,2025-06-26,63.0,24.7,103.4,5.0,Cash,Completed,Standard
+5100,301,8,6,2025-04-26,21.0,8.8,27.88,0.0,Card,Completed,Comfort
+5101,304,1,11,2025-05-13,65.0,15.7,42.78,0.0,Cash,Cancelled,Van
+5011,310,4,5,2025-04-28,86.0,28.6,82.06,0.0,Card,Completed,Electric
